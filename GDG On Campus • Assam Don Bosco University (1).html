@@ -1,0 +1,1916 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GDG On Campus • Assam Don Bosco University</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        google: {
+                            blue: '#4285F4',
+                            red: '#EA4335',
+                            yellow: '#FBBC04',
+                            green: '#34A853',
+                            grey: '#5F6368',
+                            dark: '#202124'
+                        }
+                    },
+                    boxShadow: {
+                        'card': '0 1px 3px rgba(15, 23, 42, 0.04), 0 6px 24px -4px rgba(15, 23, 42, 0.06)',
+                        'card-hover': '0 12px 32px -6px rgba(66, 133, 244, 0.14), 0 4px 12px -2px rgba(15, 23, 42, 0.05)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Clean 4-color Google top accent stripe */
+        .google-stripe {
+            background: linear-gradient(90deg, #4285F4 0% 25%, #EA4335 25% 50%, #FBBC04 50% 75%, #34A853 75% 100%);
+        }
+
+        /* Subtle editorial dot pattern */
+        .bg-editorial-dots {
+            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+        .dark .bg-editorial-dots {
+            background-image: radial-gradient(rgba(148, 163, 184, 0.14) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-google-blue selection:text-white">
+
+    <!-- Top 4-Color Google Accent Bar -->
+    <div class="h-1 w-full google-stripe fixed top-0 left-0 z-50"></div>
+
+    <!-- ===================================================================== -->
+    <!-- SINGLE-LINE SPACIOUS STICKY NAVIGATION BAR                            -->
+    <!-- ===================================================================== -->
+    <header class="sticky top-1 z-40 bg-white/90 dark:bg-slate-950/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+            <!-- Left: Official Don Bosco University Crest + 4-Color GDG Bracket + GDG On Campus • ADBU -->
+            <a href="#" onclick="closeSubPages()" class="flex items-center gap-2.5 sm:gap-3 group focus:outline-none shrink-0">
+                <!-- Official Circular Don Bosco University Crest -->
+                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white p-0.5 shadow-2xs border border-slate-200/90 dark:border-slate-700 flex items-center justify-center overflow-hidden shrink-0 transition-transform duration-200 group-hover:scale-105">
+                    <img
+                        src="1000135418_3.jpg"
+                        alt="Don Bosco University Crest"
+                        class="w-full h-full object-contain rounded-full"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                    />
+                    <!-- Crisp Custom SVG Crest Matching 1000135418_3.jpg (Navy & Gold Seal, Cross & World Map, Carpe Diem Book, Blue Star, ASSAM/INDIA Ribbons) -->
+                    <svg style="display:none;" class="w-full h-full" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Don Bosco University Crest">
+                        <defs>
+                            <radialGradient id="dbuInnerGlow" cx="50%" cy="62%" r="55%">
+                                <stop offset="0%" stop-color="#FFFFFF"/>
+                                <stop offset="55%" stop-color="#DCE8F8"/>
+                                <stop offset="100%" stop-color="#9BB6DB"/>
+                            </radialGradient>
+                            <linearGradient id="dbuGoldRim" x1="0" y1="0" x2="220" y2="220" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#E5C88B"/>
+                                <stop offset="50%" stop-color="#B89347"/>
+                                <stop offset="100%" stop-color="#DFC07D"/>
+                            </linearGradient>
+                            <path id="dbuTopArc" d="M 38,108 A 72,72 0 1,1 182,108"/>
+                        </defs>
+                        <!-- Outer Gold & Navy Seal Ring -->
+                        <circle cx="110" cy="104" r="92" fill="#1C3D6E" stroke="url(#dbuGoldRim)" stroke-width="5"/>
+                        <circle cx="110" cy="104" r="71" fill="url(#dbuInnerGlow)" stroke="url(#dbuGoldRim)" stroke-width="3.5"/>
+                        <!-- Gold Side Loop Accents -->
+                        <path d="M22 92 C32 104, 38 104, 41 96" stroke="url(#dbuGoldRim)" stroke-width="4" stroke-linecap="round"/>
+                        <path d="M198 92 C188 104, 182 104, 179 96" stroke="url(#dbuGoldRim)" stroke-width="4" stroke-linecap="round"/>
+                        <!-- Curved White Text: DON BOSCO UNIVERSITY -->
+                        <text fill="#FFFFFF" font-family="Georgia, serif" font-size="14.5" font-weight="bold" letter-spacing="1.4">
+                            <textPath href="#dbuTopArc" startOffset="50%" text-anchor="middle">DON BOSCO UNIVERSITY</textPath>
+                        </text>
+                        <!-- Subtle Radiant Cross & World Continents Inside -->
+                        <rect x="104" y="38" width="12" height="122" fill="#FFFFFF" fill-opacity="0.72"/>
+                        <rect x="64" y="68" width="92" height="12" fill="#FFFFFF" fill-opacity="0.72"/>
+                        <path d="M116 74 C128 72, 138 76, 144 82 C136 86, 126 88, 118 84 Z" fill="#5D84BC" fill-opacity="0.78"/>
+                        <path d="M118 96 C132 94, 144 102, 140 116 C130 124, 120 120, 116 108 Z" fill="#5D84BC" fill-opacity="0.78"/>
+                        <path d="M74 118 C84 116, 92 122, 90 130 C80 132, 72 126, 74 118 Z" fill="#5D84BC" fill-opacity="0.78"/>
+                        <!-- Green ASSAM (Left) & INDIA (Right) Ribbons -->
+                        <path d="M18 142 C24 166, 54 182, 86 184 L82 197 C46 194, 16 176, 10 150 Z" fill="#0E8A47" stroke="#084C27" stroke-width="1.5"/>
+                        <path d="M202 142 C196 166, 166 182, 134 184 L138 197 C174 194, 204 176, 210 150 Z" fill="#0E8A47" stroke="#084C27" stroke-width="1.5"/>
+                        <text x="44" y="182" fill="#FFFFFF" font-family="Georgia, serif" font-size="9.5" font-weight="bold" transform="rotate(24 44 182)">ASSAM</text>
+                        <text x="152" y="191" fill="#FFFFFF" font-family="Georgia, serif" font-size="9.5" font-weight="bold" transform="rotate(-24 152 191)">INDIA</text>
+                        <!-- Gold Bottom Banner ("Life in its Fullness") -->
+                        <path d="M68 193 Q110 212 152 193 L147 205 Q110 222 73 205 Z" fill="#DFC07D" stroke="#6B5324" stroke-width="1.4"/>
+                        <!-- Open Book ("Carpe Diem") -->
+                        <path d="M84 164 Q97 159 110 165 Q123 159 136 164 L136 188 Q123 183 110 189 Q97 183 84 188 Z" fill="#FFFDF7" stroke="#5C441E" stroke-width="2"/>
+                        <line x1="110" y1="165" x2="110" y2="189" stroke="#5C441E" stroke-width="1.8"/>
+                        <text x="97" y="177" fill="#1E293B" font-family="Georgia, serif" font-style="italic" font-size="6.8" font-weight="bold" text-anchor="middle">Carpe</text>
+                        <text x="123" y="177" fill="#1E293B" font-family="Georgia, serif" font-style="italic" font-size="6.8" font-weight="bold" text-anchor="middle">Diem</text>
+                        <!-- Blue Five-Pointed Star at Bottom -->
+                        <polygon points="110,183 114,194 126,194 116,201 120,212 110,205 100,212 104,201 94,194 106,194" fill="#234099" stroke="#DFC07D" stroke-width="1.6"/>
+                    </svg>
+                </div>
+
+                <!-- Vertical Divider -->
+                <span class="h-5 w-px bg-slate-200 dark:bg-slate-800 shrink-0"></span>
+
+                <!-- 4-Color Google Developer Groups Bracket -->
+                <svg class="w-8 h-5 shrink-0 transition-transform duration-200 group-hover:scale-105" viewBox="0 0 96 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="GDG Logo">
+                    <path d="M36.5 8.5L13.5 24.5C10.2 26.8 10.2 31.7 13.5 34L36.5 50" stroke="#4285F4" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M36.5 8.5L13.5 24.5" stroke="#EA4335" stroke-width="11" stroke-linecap="round"/>
+                    <path d="M59.5 8.5L82.5 24.5C85.8 26.8 85.8 31.7 82.5 34L59.5 50" stroke="#FBBC04" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M59.5 8.5L82.5 24.5" stroke="#34A853" stroke-width="11" stroke-linecap="round"/>
+                </svg>
+                <span class="font-display font-bold text-sm sm:text-base tracking-tight text-slate-900 dark:text-white">
+                    GDG On Campus <span class="text-slate-400 font-normal mx-1">•</span> <span class="text-google-blue">ADBU</span>
+                </span>
+            </a>
+
+            <!-- Center: Balanced Desktop Navigation Links -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600 dark:text-slate-300">
+                <a href="#events" onclick="closeSubPages()" class="hover:text-google-blue transition-colors">Upcoming Events</a>
+                <a href="#achievements" onclick="closeSubPages()" class="hover:text-google-blue transition-colors">Achievements</a>
+                <a href="#alumni" onclick="closeSubPages()" class="hover:text-google-blue transition-colors">Past People</a>
+            </nav>
+
+            <!-- Right: Primary CTA + Theme Toggle + Mobile Menu -->
+            <div class="flex items-center gap-2.5">
+                <button onclick="openEventsPage('All', true)" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-google-blue hover:bg-blue-600 text-white font-display font-semibold text-xs sm:text-sm shadow-xs transition-all">
+                    <span>Register for Events</span>
+                </button>
+
+                <button onclick="toggleTheme()" aria-label="Toggle dark mode" class="p-2 rounded-xl border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-900 transition-colors">
+                    <i data-lucide="sun" class="w-4 h-4 hidden dark:block text-google-yellow"></i>
+                    <i data-lucide="moon" class="w-4 h-4 block dark:hidden"></i>
+                </button>
+
+                <button onclick="toggleMobileMenu()" aria-label="Open menu" class="md:hidden p-2 rounded-xl border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200">
+                    <i data-lucide="menu" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Drawer -->
+        <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-4 space-y-2">
+            <a href="#events" onclick="closeSubPages(); closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-900">Upcoming Events</a>
+            <a href="#achievements" onclick="closeSubPages(); closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-900">Achievements</a>
+            <a href="#alumni" onclick="closeSubPages(); closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-900">Past People</a>
+            <button onclick="openEventsPage('All', true); closeMobileMenu()" class="w-full mt-2 py-2.5 rounded-xl bg-google-blue text-white font-display font-semibold text-sm">
+                Register for Events
+            </button>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- MAIN LANDING PAGE VIEW                                                -->
+    <!-- ===================================================================== -->
+    <main id="mainSiteView">
+
+        <!-- 1. BALANCED, MODERN GOOGLE-EDITORIAL HERO SECTION -->
+        <section class="relative bg-editorial-dots border-b border-slate-200 dark:border-slate-800 pt-14 pb-16 sm:pt-20 sm:pb-24">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <!-- Official 4-Color GDG On Campus • Assam Don Bosco University Lockup -->
+                <div class="inline-flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 px-5 py-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-card mb-8">
+                    <svg class="w-10 h-6 shrink-0" viewBox="0 0 96 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M36.5 8.5L13.5 24.5C10.2 26.8 10.2 31.7 13.5 34L36.5 50" stroke="#4285F4" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M36.5 8.5L13.5 24.5" stroke="#EA4335" stroke-width="11" stroke-linecap="round"/>
+                        <path d="M59.5 8.5L82.5 24.5C85.8 26.8 85.8 31.7 82.5 34L59.5 50" stroke="#FBBC04" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M59.5 8.5L82.5 24.5" stroke="#34A853" stroke-width="11" stroke-linecap="round"/>
+                    </svg>
+                    <div class="text-center sm:text-left">
+                        <div class="font-display font-bold text-base sm:text-lg text-slate-900 dark:text-white leading-tight">
+                            Google Developer Groups
+                        </div>
+                        <div class="text-xs sm:text-sm font-medium leading-tight mt-0.5">
+                            <span class="text-google-blue font-semibold">On Campus</span>
+                            <span class="text-slate-400 mx-1">•</span>
+                            <span class="text-slate-600 dark:text-slate-400">Assam Don Bosco University</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Punchy Editorial Headline -->
+                <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.5rem] text-slate-900 dark:text-white tracking-tight leading-[1.12] max-w-4xl mx-auto">
+                    Build, Learn &amp; Connect at <span class="text-google-blue">Assam Don Bosco University</span>
+                </h1>
+
+                <!-- Concise Subtitle -->
+                <p class="mt-5 text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto leading-relaxed">
+                    The official peer-to-peer student developer community at Azara Campus, Guwahati. Explore hands-on AI &amp; Cloud workshops, hackathons, chapter achievements, and our alumni archive.
+                </p>
+
+                <!-- Two Clean Action Buttons -->
+                <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+                    <button onclick="openEventsPage('All', true)" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-google-blue hover:bg-blue-600 text-white font-display font-semibold text-sm shadow-sm hover:shadow-md transition-all inline-flex items-center justify-center gap-2">
+                        <i data-lucide="calendar-check" class="w-4 h-4"></i>
+                        <span>Explore &amp; Register for Events</span>
+                    </button>
+                    <button onclick="openPastPeoplePage('All Past Cohorts', true)" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-100 border border-slate-200 dark:border-slate-700 font-display font-semibold text-sm transition-all inline-flex items-center justify-center gap-2">
+                        <i data-lucide="users" class="w-4 h-4 text-google-green"></i>
+                        <span>Past People Directory</span>
+                    </button>
+                </div>
+
+                <!-- Sleek Horizontal Impact Bar (4 Clean Metric Pills) -->
+                <div class="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 max-w-4xl mx-auto">
+                    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl px-4 py-4 text-center shadow-2xs">
+                        <div class="font-display font-extrabold text-xl sm:text-2xl text-google-blue">Azara</div>
+                        <div class="text-xs font-medium text-slate-500 dark:text-slate-400 mt-1">Campus Chapter</div>
+                    </div>
+                    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl px-4 py-4 text-center shadow-2xs">
+                        <div class="font-display font-extrabold text-xl sm:text-2xl text-google-red">25+</div>
+                        <div class="text-xs font-medium text-slate-500 dark:text-slate-400 mt-1">Annual Workshops</div>
+                    </div>
+                    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl px-4 py-4 text-center shadow-2xs">
+                        <div class="font-display font-extrabold text-xl sm:text-2xl text-google-yellow">650+</div>
+                        <div class="text-xs font-medium text-slate-500 dark:text-slate-400 mt-1">Student Builders</div>
+                    </div>
+                    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl px-4 py-4 text-center shadow-2xs">
+                        <div class="font-display font-extrabold text-xl sm:text-2xl text-google-green">10+</div>
+                        <div class="text-xs font-medium text-slate-500 dark:text-slate-400 mt-1">Hackathons &amp; Jams</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. UPCOMING EVENTS & QUICK REGISTRATION PREVIEW -->
+        <section id="events" class="py-16 sm:py-24 bg-slate-50/70 dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                    <div>
+                        <span class="inline-block font-mono text-xs font-semibold uppercase tracking-wider text-google-blue mb-2">
+                            01 / Campus Calendar
+                        </span>
+                        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white tracking-tight">
+                            Upcoming Events &amp; Quick Registration
+                        </h2>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 mt-1.5 max-w-xl">
+                            Reserve your seat for upcoming sessions at Azara Campus or open the full portal to manage your QR Digital Event Passes.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-3">
+                        <div class="relative w-full sm:w-64">
+                            <select 
+                                id="eventPageSelect" 
+                                onchange="handleEventDropdownChange(this.value)"
+                                aria-label="Select Event Track"
+                                class="w-full appearance-none pl-3.5 pr-9 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 hover:border-google-blue text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200 outline-none cursor-pointer transition-colors"
+                            >
+                                <option value="">Filter Track (Opens Portal)...</option>
+                                <option value="All">All Upcoming Events ↗</option>
+                                <option value="Workshop">Workshops &amp; AI Labs ↗</option>
+                                <option value="Hackathon">Hackathons &amp; Sprints ↗</option>
+                                <option value="Study Jam">Cloud &amp; Kotlin Study Jams ↗</option>
+                                <option value="Tech Talk">Tech Talks &amp; Bootcamps ↗</option>
+                                <option value="MY_PASSES">My Registered Passes ↗</option>
+                            </select>
+                            <i data-lucide="chevron-down" class="w-4 h-4 text-slate-400 absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+                        </div>
+
+                        <button onclick="openEventsPage('All', true)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-google-blue hover:bg-blue-600 text-white font-display font-semibold text-xs sm:text-sm shadow-xs transition-colors">
+                            <span>Open Full Events &amp; Registration Portal</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 3-Column Responsive Event Card Grid -->
+                <div id="eventsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. CHAPTER ACHIEVEMENTS & MILESTONES -->
+        <section id="achievements" class="py-16 sm:py-24 bg-white dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+                    <div>
+                        <span class="inline-block font-mono text-xs font-semibold uppercase tracking-wider text-google-green mb-2">
+                            02 / Impact &amp; Recognition
+                        </span>
+                        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white tracking-tight">
+                            Chapter Achievements &amp; Milestones
+                        </h2>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 mt-1.5 max-w-xl">
+                            National hackathon wins, Google Solution Challenge finalists, and open-source campus tools shipped by ADBU developers.
+                        </p>
+                    </div>
+
+                    <button onclick="openAdminModal('achievement')" class="self-start sm:self-auto inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-900 hover:bg-slate-200/80 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800 font-display font-semibold text-xs sm:text-sm transition-colors">
+                        <i data-lucide="plus" class="w-4 h-4 text-google-green"></i>
+                        <span>Add Milestone</span>
+                    </button>
+                </div>
+
+                <!-- Clean 3-Column Architectural Milestone Grid -->
+                <div id="achievementsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PAST PEOPLE & ALUMNI HALL OF FAME (EMPTY BY DEFAULT) -->
+        <section id="alumni" class="py-16 sm:py-24 bg-slate-50/70 dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+                    <div>
+                        <span class="inline-block font-mono text-xs font-semibold uppercase tracking-wider text-google-red mb-2">
+                            03 / Chapter Archive
+                        </span>
+                        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white tracking-tight">
+                            Past People &amp; Alumni Hall of Fame
+                        </h2>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 mt-1.5 max-w-xl">
+                            Choose a cohort year from the dropdown to open the dedicated Past People Directory webpage, or add past ADBU leads below.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-3">
+                        <div class="relative w-full sm:w-68">
+                            <label for="cohortPageSelect" class="sr-only">Select Cohort to Open Directory</label>
+                            <select 
+                                id="cohortPageSelect" 
+                                onchange="handleCohortDropdownChange(this.value)"
+                                class="w-full appearance-none pl-3.5 pr-9 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 hover:border-google-blue text-xs sm:text-sm font-display font-semibold text-slate-800 dark:text-slate-100 outline-none cursor-pointer transition-colors"
+                            >
+                                <option value="">Select Cohort (Opens Page)...</option>
+                                <option value="2025–26 Cohort">2025–26 Cohort ↗</option>
+                                <option value="2024–25 Cohort">2024–25 Cohort ↗</option>
+                                <option value="2023–24 Founding Cohort">2023–24 Founding Cohort ↗</option>
+                                <option value="All Past Cohorts">All Past Cohorts ↗</option>
+                            </select>
+                            <i data-lucide="chevron-down" class="w-4 h-4 text-slate-400 absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+                        </div>
+
+                        <button onclick="openAdminModal('alumni')" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-google-blue hover:bg-blue-600 text-white font-display font-semibold text-xs sm:text-sm shadow-xs transition-colors">
+                            <i data-lucide="user-plus" class="w-4 h-4"></i>
+                            <span>+ Add Past Member</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Empty State by Default / Populated Cards -->
+                <div id="alumniMainContainer"></div>
+            </div>
+        </section>
+
+        <!-- 5. FINAL BOTTOM SHOWCASE: FRAMELESS FULL-WIDTH GDG ADBU CAMPUS BANNER -->
+        <section id="campus-banner" class="relative group bg-white pt-10 sm:pt-14 pb-0 overflow-hidden">
+            <!-- Subtle Hover Action to Replace / Reset Banner Photo -->
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-end mb-2">
+                <div class="inline-flex items-center gap-2 opacity-75 group-hover:opacity-100 transition-opacity">
+                    <input type="file" id="campusBannerInput" accept="image/*" class="hidden" onchange="handleBannerPhotoUpload(event)" />
+                    <button type="button" onclick="document.getElementById('campusBannerInput').click()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs font-medium transition-colors">
+                        <i data-lucide="image" class="w-3.5 h-3.5 text-google-blue"></i>
+                        <span>Replace Photo</span>
+                    </button>
+                    <button type="button" id="resetBannerBtn" onclick="resetBannerPhoto()" class="hidden inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-600 text-xs font-medium transition-colors">
+                        <span>Reset</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Borderless / Frameless Editorial Container Flowing Seamlessly Into Footer -->
+            <div class="max-w-6xl mx-auto px-2 sm:px-6">
+                <img 
+                    id="campusShowcaseImg" 
+                    src="1000135497.png" 
+                    alt="Google Developer Groups On Campus • Assam Don Bosco University" 
+                    class="w-full h-auto block mx-auto object-contain"
+                    onerror="handleBannerFallback(this)"
+                />
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- DEDICATED FULL-PAGE VIEW 1: UPCOMING EVENTS & REGISTRATION PORTAL     -->
+    <!-- ===================================================================== -->
+    <section id="eventsPortalPageView" class="hidden min-h-[85vh] bg-slate-50/70 dark:bg-slate-950 py-10 sm:py-14">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap items-center justify-between gap-4 mb-8 pb-5 border-b border-slate-200 dark:border-slate-800">
+                <button onclick="closeEventsPage()" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white dark:bg-slate-900 hover:bg-slate-50 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 font-display font-semibold text-xs sm:text-sm transition-colors">
+                    <i data-lucide="arrow-left" class="w-4 h-4 text-google-blue"></i>
+                    <span>Back to Home</span>
+                </button>
+
+                <div class="flex flex-wrap items-center gap-2.5">
+                    <button onclick="openStandaloneTabForEvents(activeEventPortalFilter)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white dark:bg-slate-900 hover:bg-slate-50 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 text-xs font-medium transition-colors">
+                        <i data-lucide="external-link" class="w-3.5 h-3.5 text-google-green"></i>
+                        <span>Open in New Tab</span>
+                    </button>
+
+                    <button onclick="openAdminModal('event')" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-google-blue hover:bg-blue-600 text-white text-xs sm:text-sm font-display font-semibold shadow-xs transition-colors">
+                        <i data-lucide="plus" class="w-4 h-4"></i>
+                        <span>Create Event</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Portal Header & Tabs -->
+            <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-card mb-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                <div>
+                    <span class="font-mono text-xs font-semibold uppercase tracking-wider text-google-blue">GDG On Campus • Assam Don Bosco University</span>
+                    <h1 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white tracking-tight mt-1">
+                        Events &amp; Student Registration Portal
+                    </h1>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mt-1.5 max-w-2xl">
+                        Register with your ADBU Roll ID to generate an instant QR Digital Event Pass for campus entry.
+                    </p>
+                </div>
+
+                <div class="inline-flex items-center gap-1.5 bg-slate-100 dark:bg-slate-800 p-1.5 rounded-xl self-start lg:self-auto">
+                    <button id="tabBrowseEventsBtn" onclick="switchEventsPortalTab('browse')" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-display font-semibold bg-white dark:bg-slate-900 text-google-blue shadow-2xs transition-all">
+                        Upcoming Events
+                    </button>
+                    <button id="tabMyPassesBtn" onclick="switchEventsPortalTab('passes')" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-display font-semibold text-slate-600 dark:text-slate-300 transition-all flex items-center gap-1.5">
+                        <span>My Registered Passes</span>
+                        <span id="registeredPassesCountBadge" class="px-2 py-0.5 rounded-full text-[11px] bg-google-green text-white font-bold">0</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Sub-view A: Browse Events -->
+            <div id="eventsPortalBrowseSection">
+                <div id="portalEventFilterContainer" class="flex flex-wrap items-center gap-2 mb-6"></div>
+                <div id="portalEventsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+            </div>
+
+            <!-- Sub-view B: My Registered Passes -->
+            <div id="eventsPortalPassesSection" class="hidden">
+                <div id="myRegisteredPassesGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- DEDICATED FULL-PAGE VIEW 2: PAST PEOPLE COHORT DIRECTORY              -->
+    <!-- ===================================================================== -->
+    <section id="pastPeoplePageView" class="hidden min-h-[85vh] bg-slate-50/70 dark:bg-slate-950 py-10 sm:py-14">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap items-center justify-between gap-4 mb-8 pb-5 border-b border-slate-200 dark:border-slate-800">
+                <button onclick="closePastPeoplePage()" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white dark:bg-slate-900 hover:bg-slate-50 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 font-display font-semibold text-xs sm:text-sm transition-colors">
+                    <i data-lucide="arrow-left" class="w-4 h-4 text-google-blue"></i>
+                    <span>Back to Home</span>
+                </button>
+
+                <div class="flex flex-wrap items-center gap-2.5">
+                    <div class="relative">
+                        <select 
+                            id="dedicatedPageCohortSelect" 
+                            onchange="switchDedicatedCohort(this.value)"
+                            aria-label="Switch Cohort"
+                            class="appearance-none pl-3.5 pr-9 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-display font-semibold text-slate-800 dark:text-slate-100 outline-none focus:border-google-blue cursor-pointer"
+                        >
+                            <option value="2025–26 Cohort">2025–26 Cohort</option>
+                            <option value="2024–25 Cohort">2024–25 Cohort</option>
+                            <option value="2023–24 Founding Cohort">2023–24 Founding Cohort</option>
+                            <option value="All Past Cohorts">All Past Cohorts</option>
+                        </select>
+                        <i data-lucide="chevron-down" class="w-4 h-4 text-slate-400 absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+                    </div>
+
+                    <button onclick="openStandaloneTabForCohort(activePageCohort)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white dark:bg-slate-900 hover:bg-slate-50 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 text-xs font-medium transition-colors">
+                        <i data-lucide="external-link" class="w-3.5 h-3.5 text-google-green"></i>
+                        <span class="hidden sm:inline">Open in New Tab</span>
+                    </button>
+
+                    <button onclick="openAdminModal('alumni', activePageCohort === 'All Past Cohorts' ? '2025–26 Cohort' : activePageCohort)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-google-blue hover:bg-blue-600 text-white text-xs sm:text-sm font-display font-semibold shadow-xs transition-colors">
+                        <i data-lucide="user-plus" class="w-4 h-4"></i>
+                        <span>+ Add Past Member</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Cohort Header & Search -->
+            <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-card mb-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+                <div>
+                    <span class="font-mono text-xs font-semibold uppercase tracking-wider text-google-red">GDG On Campus • Assam Don Bosco University</span>
+                    <h1 id="dedicatedPageTitle" class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white tracking-tight mt-1">
+                        2025–26 Cohort — Past People Directory
+                    </h1>
+                    <p id="dedicatedPageSubtitle" class="text-sm text-slate-600 dark:text-slate-400 mt-1.5 max-w-2xl">
+                        Official archive of past student organizers, technical leads, and alumni contributors at ADBU Azara Campus.
+                    </p>
+                </div>
+
+                <div class="relative w-full md:w-72 shrink-0">
+                    <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                    <input 
+                        type="text" 
+                        id="dedicatedAlumniSearch" 
+                        oninput="renderDedicatedPageContent()"
+                        placeholder="Search name, role, batch..." 
+                        class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm text-slate-800 dark:text-slate-100 placeholder-slate-400 focus:border-google-blue outline-none transition-colors"
+                    />
+                </div>
+            </div>
+
+            <div id="dedicatedPageMembersContainer"></div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- MINIMAL, SINGLE-ROW GOOGLE-STYLE FOOTER                               -->
+    <!-- ===================================================================== -->
+    <footer class="bg-white dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 py-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
+            <div class="flex items-center gap-2.5">
+                <svg class="w-6 h-4 shrink-0" viewBox="0 0 96 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M36.5 8.5L13.5 24.5C10.2 26.8 10.2 31.7 13.5 34L36.5 50" stroke="#4285F4" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M36.5 8.5L13.5 24.5" stroke="#EA4335" stroke-width="11" stroke-linecap="round"/>
+                    <path d="M59.5 8.5L82.5 24.5C85.8 26.8 85.8 31.7 82.5 34L59.5 50" stroke="#FBBC04" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M59.5 8.5L82.5 24.5" stroke="#34A853" stroke-width="11" stroke-linecap="round"/>
+                </svg>
+                <span class="font-display font-semibold text-slate-800 dark:text-slate-200">GDG On Campus • Assam Don Bosco University</span>
+                <span class="hidden md:inline text-slate-400">— Azara, Guwahati, Assam 781017</span>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-5">
+                <a href="#events" onclick="closeSubPages()" class="hover:text-google-blue transition-colors">Events</a>
+                <a href="#achievements" onclick="closeSubPages()" class="hover:text-google-blue transition-colors">Achievements</a>
+                <a href="#alumni" onclick="closeSubPages()" class="hover:text-google-blue transition-colors">Past People</a>
+                <span class="text-slate-400">© 2026 GDG ADBU</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL 1: ADBU STUDENT REGISTRATION & QR DIGITAL PASS GENERATOR        -->
+    <!-- ===================================================================== -->
+    <div id="rsvpModal" class="fixed inset-0 z-50 hidden bg-slate-950/70 backdrop-blur-xs flex items-center justify-center p-4" onclick="if(event.target === this) closeRsvpModal()">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl max-h-[92vh] flex flex-col">
+            <div class="h-1.5 w-full google-stripe shrink-0"></div>
+            <div class="px-6 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between shrink-0">
+                <h3 id="rsvpModalTitle" class="font-display font-bold text-base sm:text-lg text-slate-900 dark:text-white">Event Registration</h3>
+                <button onclick="closeRsvpModal()" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-600 dark:hover:text-white">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <div class="overflow-y-auto">
+                <!-- Registration Form -->
+                <form id="rsvpForm" onsubmit="submitRsvp(event)" class="p-6 space-y-4">
+                    <div class="p-3.5 rounded-xl bg-blue-50/80 dark:bg-blue-950/40 border border-blue-200/80 dark:border-blue-800/60">
+                        <div id="rsvpEventCategory" class="font-mono text-[11px] font-semibold uppercase tracking-wider text-google-blue">Workshop</div>
+                        <div id="rsvpEventName" class="font-display font-bold text-sm sm:text-base text-slate-900 dark:text-white mt-0.5">Event Name</div>
+                        <div id="rsvpEventMeta" class="text-xs text-slate-600 dark:text-slate-400 mt-1">Date • Venue</div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1">Full Name *</label>
+                            <input type="text" id="rsvpStudentName" required placeholder="e.g., Bhargav Kalita" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none focus:border-google-blue" />
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1">ADBU Roll / Enrollment ID *</label>
+                            <input type="text" id="rsvpRollNo" required placeholder="e.g., DC2024BTE0142" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none focus:border-google-blue" />
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1">Department *</label>
+                            <select id="rsvpDept" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none focus:border-google-blue">
+                                <option value="B.Tech CSE">B.Tech CSE</option>
+                                <option value="B.Tech AI & DS">B.Tech AI &amp; Data Science</option>
+                                <option value="B.Tech ECE">B.Tech ECE</option>
+                                <option value="B.Tech EEE / Civil / Mech">B.Tech EEE / Civil / Mech</option>
+                                <option value="BCA / MCA">BCA / MCA</option>
+                                <option value="Other ADBU School">Other ADBU School</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1">Semester *</label>
+                            <select id="rsvpSemester" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none focus:border-google-blue">
+                                <option value="1st Semester">1st Semester</option>
+                                <option value="2nd Semester">2nd Semester</option>
+                                <option value="3rd Semester">3rd Semester</option>
+                                <option value="4th Semester">4th Semester</option>
+                                <option value="5th Semester">5th Semester</option>
+                                <option value="6th Semester">6th Semester</option>
+                                <option value="7th Semester">7th Semester</option>
+                                <option value="8th Semester">8th Semester</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1">University / Personal Email *</label>
+                            <input type="email" id="rsvpEmail" required placeholder="student@dbuniversity.ac.in" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none focus:border-google-blue" />
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1">Phone / WhatsApp *</label>
+                            <input type="tel" id="rsvpPhone" required placeholder="+91 98640 XXXXX" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none focus:border-google-blue" />
+                        </div>
+                    </div>
+
+                    <button type="submit" class="w-full py-3 rounded-xl bg-google-blue hover:bg-blue-600 text-white font-display font-bold text-sm shadow-sm transition-all flex items-center justify-center gap-2">
+                        <i data-lucide="ticket" class="w-4 h-4"></i>
+                        <span>Complete Registration &amp; Generate Pass</span>
+                    </button>
+                </form>
+
+                <!-- QR Digital Pass View -->
+                <div id="digitalPassView" class="hidden p-6">
+                    <div class="rounded-2xl border-2 border-dashed border-google-blue/50 bg-slate-50 dark:bg-slate-800/60 p-5">
+                        <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-700 pb-3.5 mb-3.5">
+                            <span class="font-mono text-xs font-semibold uppercase tracking-wider text-google-green flex items-center gap-1.5">
+                                <span class="w-2 h-2 rounded-full bg-google-green"></span>
+                                Verified ADBU Pass
+                            </span>
+                            <span id="passTicketCode" class="font-mono text-xs font-bold px-2.5 py-0.5 rounded bg-slate-900 text-white dark:bg-white dark:text-slate-900">#ADBU-2026</span>
+                        </div>
+
+                        <h4 id="passEventTitle" class="font-display font-bold text-base text-slate-900 dark:text-white leading-snug mb-1">Event Title</h4>
+                        <p id="passEventDetails" class="text-xs text-slate-500 dark:text-slate-400 mb-4">Date • Azara Campus</p>
+
+                        <div class="flex items-start justify-between gap-3 bg-white dark:bg-slate-900 p-3.5 rounded-xl border border-slate-200 dark:border-slate-700 mb-4">
+                            <div class="space-y-2 text-xs">
+                                <div>
+                                    <span class="text-slate-400 block text-[10px] uppercase">Attendee</span>
+                                    <span id="passAttendeeName" class="font-semibold text-slate-800 dark:text-slate-100">Name</span>
+                                </div>
+                                <div>
+                                    <span class="text-slate-400 block text-[10px] uppercase">Roll ID • Dept &amp; Sem</span>
+                                    <span id="passAttendeeRoll" class="font-semibold text-slate-800 dark:text-slate-100">Roll • Dept</span>
+                                </div>
+                                <div>
+                                    <span class="text-slate-400 block text-[10px] uppercase">Contact</span>
+                                    <span id="passAttendeeTrack" class="font-medium text-slate-700 dark:text-slate-300">Contact</span>
+                                </div>
+                            </div>
+
+                            <div id="passQrContainer" class="w-20 h-20 p-1.5 bg-white rounded-lg border border-slate-200 shrink-0 flex items-center justify-center"></div>
+                        </div>
+
+                        <div class="text-center">
+                            <span class="text-[10px] font-mono text-slate-400">GDG ON CAMPUS • ASSAM DON BOSCO UNIVERSITY</span>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-2.5 mt-4">
+                        <button onclick="downloadDigitalPass(activeRsvpEventId)" class="py-2.5 px-3 rounded-xl bg-google-blue hover:bg-blue-600 text-white text-xs font-display font-semibold transition-colors flex items-center justify-center gap-1.5">
+                            <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                            <span>Download / Print</span>
+                        </button>
+                        <button onclick="cancelRsvp()" class="py-2.5 px-3 rounded-xl border border-rose-300 dark:border-rose-800 text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 text-xs font-semibold transition-colors">
+                            Cancel Pass
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL 2: ADD EVENT, MILESTONE, OR PAST MEMBER                         -->
+    <!-- ===================================================================== -->
+    <div id="adminModal" class="fixed inset-0 z-50 hidden bg-slate-950/70 backdrop-blur-xs flex items-center justify-center p-4" onclick="if(event.target === this) closeAdminModal()">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl max-h-[90vh] flex flex-col">
+            <div class="h-1.5 w-full google-stripe shrink-0"></div>
+            <div class="px-6 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between shrink-0">
+                <h3 id="adminModalTitle" class="font-display font-bold text-base sm:text-lg text-slate-900 dark:text-white">Add Entry</h3>
+                <button onclick="closeAdminModal()" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-600 dark:hover:text-white">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <div class="p-6 overflow-y-auto">
+                <form id="adminForm" onsubmit="handleAdminSubmit(event)" class="space-y-4">
+                    <div id="adminFormFields" class="space-y-3.5"></div>
+                    <div class="pt-2 flex items-center justify-end gap-2.5">
+                        <button type="button" onclick="closeAdminModal()" class="px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-600 dark:text-slate-300">Cancel</button>
+                        <button type="submit" class="px-5 py-2.5 rounded-xl bg-google-blue hover:bg-blue-600 text-white font-display font-semibold text-xs sm:text-sm shadow-xs">Save Entry</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toastContainer" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+    <script>
+        // =====================================================================
+        // INITIAL DATA & STATE (LocalStorage Synced)
+        // =====================================================================
+        const DEFAULT_EVENTS = [
+            {
+                id: 'evt-1',
+                title: 'Build with AI: Gemini & Web Agents Workshop',
+                category: 'Workshop',
+                date: 'January 18, 2027 • 10:30 AM IST',
+                venue: 'School of Technology Auditorium, Azara',
+                description: 'Hands-on lab building multimodal AI applications and autonomous web agents using Gemini APIs, Firebase, and modern JavaScript.',
+                seatsTotal: 140,
+                seatsTaken: 112,
+                accent: 'blue'
+            },
+            {
+                id: 'evt-2',
+                title: 'ADBU Winter DevFest & Hackathon 2027',
+                category: 'Hackathon',
+                date: 'February 06–07, 2027 • 36-Hour Sprint',
+                venue: 'Central Innovation Lab & Atrium, Azara',
+                description: 'Flagship campus hackathon solving real-world challenges across Northeast India in AgriTech, Flood Resilience, and Smart Campus.',
+                seatsTotal: 200,
+                seatsTaken: 178,
+                accent: 'red'
+            },
+            {
+                id: 'evt-3',
+                title: 'Android & Kotlin Multiplatform Study Jam',
+                category: 'Study Jam',
+                date: 'February 21, 2027 • 2:00 PM IST',
+                venue: 'CSE Lab Complex 2, Block B, Azara',
+                description: 'Build cross-platform mobile apps with Jetpack Compose and Kotlin Multiplatform from scratch and earn official developer badges.',
+                seatsTotal: 90,
+                seatsTaken: 64,
+                accent: 'green'
+            }
+        ];
+
+        const DEFAULT_ACHIEVEMENTS = [
+            {
+                id: 'ach-1',
+                title: 'Top 50 Regional Finalists — Google Solution Challenge',
+                category: 'Global Recognition',
+                year: '2026',
+                metric: 'Top 50 / 3,500+ Teams',
+                description: 'Team "BrahmaputraPulse" from ADBU Azara built an AI-powered early flood-warning & community relief platform for Assam.',
+                accent: 'blue'
+            },
+            {
+                id: 'ach-2',
+                title: 'Smart India Hackathon (SIH) Grand Finale Winners',
+                category: 'Hackathon',
+                year: '2025',
+                metric: '1st Place National Winner',
+                description: '6-member ADBU student developer squad clinched the national title in the Software Edition for an automated vernacular speech tool.',
+                accent: 'red'
+            },
+            {
+                id: 'ach-3',
+                title: 'Tier-1 Campus Badge — GenAI & Cloud Study Jams',
+                category: 'Community Milestone',
+                year: '2026',
+                metric: '310+ Certified Students',
+                description: 'Recognized among the top-performing campus chapters in Northeast India for completion rate in Google Cloud & GenAI labs.',
+                accent: 'green'
+            },
+            {
+                id: 'ach-4',
+                title: 'ADBU Campus Navigator & Shuttle Tracker',
+                category: 'Open Source',
+                year: '2025',
+                metric: '1,800+ Monthly Student Users',
+                description: 'Open-source web app maintained by GDG ADBU core contributors providing live Guwahati–Azara bus timings and lab schedules.',
+                accent: 'yellow'
+            },
+            {
+                id: 'ach-5',
+                title: 'Northeast DevSummit Host Chapter',
+                category: 'Community Milestone',
+                year: '2025',
+                metric: '450+ Attendees Across 12 Colleges',
+                description: 'Hosted student developers from IIT Guwahati, Tezpur University, NIT Silchar, and AEC at the Azara campus.',
+                accent: 'blue'
+            },
+            {
+                id: 'ach-6',
+                title: '24+ Merged PRs in Open Source & Hacktoberfest',
+                category: 'Open Source',
+                year: '2026',
+                metric: '18 Campus Contributors',
+                description: 'ADBU freshmen and sophomores contributed UI fixes, documentation, and CLI tools to open-source repositories.',
+                accent: 'green'
+            }
+        ];
+
+        // Past People section starts completely empty by default
+        const DEFAULT_ALUMNI = [];
+
+        let eventsData = JSON.parse(localStorage.getItem('gdg_adbu_events')) || DEFAULT_EVENTS;
+        let achievementsData = JSON.parse(localStorage.getItem('gdg_adbu_achievements')) || DEFAULT_ACHIEVEMENTS;
+        let alumniData = JSON.parse(localStorage.getItem('gdg_adbu_alumni')) || DEFAULT_ALUMNI;
+        let userRsvps = JSON.parse(localStorage.getItem('gdg_adbu_rsvps')) || {};
+
+        let activeEventPortalFilter = 'All';
+        let activePageCohort = '2025–26 Cohort';
+        let activeRsvpEventId = null;
+        let currentAdminType = null;
+
+        // =====================================================================
+        // ACCENT PALETTE HELPER
+        // =====================================================================
+        function getAccentClasses(accent) {
+            const map = {
+                blue: {
+                    borderTop: 'border-t-google-blue',
+                    borderLeft: 'border-l-google-blue',
+                    badge: 'bg-blue-50 text-blue-700 border-blue-200/80 dark:bg-blue-950/60 dark:text-blue-300 dark:border-blue-800/60',
+                    dot: 'bg-google-blue',
+                    avatar: 'from-blue-500 to-blue-700'
+                },
+                red: {
+                    borderTop: 'border-t-google-red',
+                    borderLeft: 'border-l-google-red',
+                    badge: 'bg-rose-50 text-rose-700 border-rose-200/80 dark:bg-rose-950/60 dark:text-rose-300 dark:border-rose-800/60',
+                    dot: 'bg-google-red',
+                    avatar: 'from-rose-500 to-red-700'
+                },
+                yellow: {
+                    borderTop: 'border-t-google-yellow',
+                    borderLeft: 'border-l-google-yellow',
+                    badge: 'bg-amber-50 text-amber-800 border-amber-200/80 dark:bg-amber-950/60 dark:text-amber-300 dark:border-amber-800/60',
+                    dot: 'bg-google-yellow',
+                    avatar: 'from-amber-400 to-orange-600'
+                },
+                green: {
+                    borderTop: 'border-t-google-green',
+                    borderLeft: 'border-l-google-green',
+                    badge: 'bg-emerald-50 text-emerald-700 border-emerald-200/80 dark:bg-emerald-950/60 dark:text-emerald-300 dark:border-emerald-800/60',
+                    dot: 'bg-google-green',
+                    avatar: 'from-emerald-500 to-teal-700'
+                }
+            };
+            return map[accent] || map.blue;
+        }
+
+        // =====================================================================
+        // INITIALIZATION & NAVIGATION
+        // =====================================================================
+        document.addEventListener('DOMContentLoaded', () => {
+            if (localStorage.getItem('gdg_adbu_theme') === 'dark') {
+                document.documentElement.classList.add('dark');
+            }
+
+            renderEvents();
+            renderAchievements();
+            renderAlumniMainSection();
+            updateRegisteredPassesBadge();
+            initCampusBanner();
+
+            handleHashRoute();
+            window.addEventListener('hashchange', handleHashRoute);
+
+            window.addEventListener('storage', () => {
+                eventsData = JSON.parse(localStorage.getItem('gdg_adbu_events')) || DEFAULT_EVENTS;
+                achievementsData = JSON.parse(localStorage.getItem('gdg_adbu_achievements')) || DEFAULT_ACHIEVEMENTS;
+                alumniData = JSON.parse(localStorage.getItem('gdg_adbu_alumni')) || DEFAULT_ALUMNI;
+                userRsvps = JSON.parse(localStorage.getItem('gdg_adbu_rsvps')) || {};
+                renderEvents();
+                renderPortalEvents();
+                renderMyRegisteredPasses();
+                renderAchievements();
+                renderAlumniMainSection();
+                renderDedicatedPageContent();
+                updateRegisteredPassesBadge();
+            });
+
+            lucide.createIcons();
+        });
+
+        function handleHashRoute() {
+            const hash = decodeURIComponent(window.location.hash || '');
+            if (hash.startsWith('#events-portal')) {
+                const track = hash.replace('#events-portal/', '').replace('#events-portal', '') || 'All';
+                openEventsPage(track, false);
+            } else if (hash.startsWith('#past-people/')) {
+                const cohortName = hash.replace('#past-people/', '');
+                if (cohortName) openPastPeoplePage(cohortName, false);
+            }
+        }
+
+        function closeSubPages() {
+            document.getElementById('eventsPortalPageView')?.classList.add('hidden');
+            document.getElementById('pastPeoplePageView')?.classList.add('hidden');
+            document.getElementById('mainSiteView')?.classList.remove('hidden');
+        }
+
+        function toggleTheme() {
+            const html = document.documentElement;
+            html.classList.toggle('dark');
+            localStorage.setItem('gdg_adbu_theme', html.classList.contains('dark') ? 'dark' : 'light');
+        }
+
+        function toggleMobileMenu() {
+            document.getElementById('mobileMenu')?.classList.toggle('hidden');
+        }
+
+        function closeMobileMenu() {
+            document.getElementById('mobileMenu')?.classList.add('hidden');
+        }
+
+        // =====================================================================
+        // CAMPUS BANNER SHOWCASE (1000135497.png + CLEAN FALLBACK)
+        // =====================================================================
+        function initCampusBanner() {
+            const savedBanner = localStorage.getItem('gdg_adbu_custom_banner');
+            const imgEl = document.getElementById('campusShowcaseImg');
+            const resetBtn = document.getElementById('resetBannerBtn');
+            if (savedBanner && imgEl) {
+                imgEl.src = savedBanner;
+                if (resetBtn) resetBtn.classList.remove('hidden');
+            }
+        }
+
+        function handleBannerPhotoUpload(event) {
+            const file = event.target.files?.[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const dataUrl = e.target?.result;
+                if (!dataUrl) return;
+                const imgEl = document.getElementById('campusShowcaseImg');
+                const resetBtn = document.getElementById('resetBannerBtn');
+                if (imgEl) imgEl.src = dataUrl;
+                if (resetBtn) resetBtn.classList.remove('hidden');
+                try {
+                    localStorage.setItem('gdg_adbu_custom_banner', dataUrl);
+                } catch (err) {}
+                showToast('Campus banner photo updated!', 'success');
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function resetBannerPhoto() {
+            localStorage.removeItem('gdg_adbu_custom_banner');
+            const imgEl = document.getElementById('campusShowcaseImg');
+            const resetBtn = document.getElementById('resetBannerBtn');
+            const inputEl = document.getElementById('campusBannerInput');
+            if (imgEl) imgEl.src = '1000135497.png';
+            if (resetBtn) resetBtn.classList.add('hidden');
+            if (inputEl) inputEl.value = '';
+            showToast('Restored default GDG ADBU campus banner.', 'info');
+        }
+
+        function handleBannerFallback(imgEl) {
+            imgEl.onerror = null;
+            const fallbackSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560">
+                <rect width="1200" height="560" fill="#FFFFFF"/>
+                <g transform="translate(215, 64)">
+                    <path d="M48 14 L14 38 C9 42 9 50 14 54 L48 78" stroke="#4285F4" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                    <path d="M48 14 L14 38" stroke="#EA4335" stroke-width="16" stroke-linecap="round" fill="none"/>
+                    <path d="M78 14 L112 38 C117 42 117 50 112 54 L78 78" stroke="#FBBC04" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                    <path d="M78 14 L112 38" stroke="#34A853" stroke-width="16" stroke-linecap="round" fill="none"/>
+                    <text x="148" y="54" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="500" fill="#5F6368" letter-spacing="-1">Google Developer Groups</text>
+                    <text x="150" y="102" font-family="Inter, Arial, sans-serif" font-size="33" font-weight="500">
+                        <tspan fill="#4285F4">On Campus</tspan>
+                        <tspan fill="#5F6368"> • Assam Don Bosco University</tspan>
+                    </text>
+                </g>
+                <g transform="translate(50, 250)">
+                    <polygon points="20,108 165,86 285,134 285,146 165,98 20,120" fill="#D97757" stroke="#5C3A21" stroke-width="2"/>
+                    <polygon points="26,118 165,96 285,144 285,296 26,296" fill="#F3DC8B" stroke="#6B5324" stroke-width="2"/>
+                    <rect x="285" y="138" width="175" height="12" fill="#D97757" stroke="#5C3A21" stroke-width="1.8"/>
+                    <rect x="285" y="150" width="175" height="146" fill="#EED278" stroke="#6B5324" stroke-width="2"/>
+                    <rect x="640" y="138" width="175" height="12" fill="#D97757" stroke="#5C3A21" stroke-width="1.8"/>
+                    <rect x="640" y="150" width="175" height="146" fill="#EED278" stroke="#6B5324" stroke-width="2"/>
+                    <polygon points="1080,108 935,86 815,134 815,146 935,98 1080,120" fill="#D97757" stroke="#5C3A21" stroke-width="2"/>
+                    <polygon points="1074,118 935,96 815,144 815,296 1074,296" fill="#F3DC8B" stroke="#6B5324" stroke-width="2"/>
+                    <polygon points="454,74 550,56 646,74" fill="#D97757" stroke="#5C3A21" stroke-width="2"/>
+                    <rect x="460" y="74" width="180" height="222" fill="#F6E094" stroke="#6B5324" stroke-width="2.2"/>
+                    <g fill="#5B6B73" stroke="#4A3519" stroke-width="1.5">
+                        <rect x="478" y="84" width="28" height="22" rx="2"/><rect x="536" y="84" width="28" height="22" rx="2"/><rect x="594" y="84" width="28" height="22" rx="2"/>
+                        <rect x="478" y="126" width="28" height="22" rx="2"/><rect x="536" y="126" width="28" height="22" rx="2"/><rect x="594" y="126" width="28" height="22" rx="2"/>
+                        <rect x="478" y="168" width="28" height="22" rx="2"/><rect x="536" y="168" width="28" height="22" rx="2"/><rect x="594" y="168" width="28" height="22" rx="2"/>
+                        <rect x="478" y="210" width="28" height="22" rx="2"/><rect x="594" y="210" width="28" height="22" rx="2"/>
+                        <rect x="478" y="256" width="28" height="26" rx="2"/><rect x="536" y="256" width="28" height="26" rx="2"/><rect x="594" y="256" width="28" height="26" rx="2"/>
+                    </g>
+                    <path d="M532 238 V206 A18 18 0 0 1 568 206 V238 Z" fill="#FFFDF7" stroke="#6B5324" stroke-width="1.8"/>
+                    <rect x="18" y="293" width="1064" height="10" rx="5" fill="#4D7C0F"/>
+                </g>
+            </svg>`;
+            imgEl.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(fallbackSvg);
+        }
+
+        // =====================================================================
+        // EVENTS & REGISTRATION PORTAL
+        // =====================================================================
+        function updateRegisteredPassesBadge() {
+            const badge = document.getElementById('registeredPassesCountBadge');
+            if (badge) badge.textContent = Object.keys(userRsvps).length;
+        }
+
+        function generateQrSvg(seedText) {
+            let hash = 0;
+            for (let i = 0; i < seedText.length; i++) {
+                hash = ((hash << 5) - hash) + seedText.charCodeAt(i);
+                hash |= 0;
+            }
+            const size = 7;
+            let cells = '';
+            for (let r = 0; r < size; r++) {
+                for (let c = 0; c < size; c++) {
+                    const isCorner = (r < 2 && c < 2) || (r < 2 && c > 4) || (r > 4 && c < 2);
+                    const bit = isCorner || (((Math.abs(hash + r * 13 + c * 7)) % 3) !== 0);
+                    if (bit) {
+                        cells += `<rect x="${c * 10 + 5}" y="${r * 10 + 5}" width="8" height="8" rx="1.5" fill="#0f172a"/>`;
+                    }
+                }
+            }
+            return `<svg viewBox="0 0 80 80" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">${cells}</svg>`;
+        }
+
+        function renderEventCardHtml(evt) {
+            const styles = getAccentClasses(evt.accent);
+            const rsvpRecord = userRsvps[evt.id];
+            const currentTaken = evt.seatsTaken + (rsvpRecord ? 1 : 0);
+            const seatsLeft = Math.max(0, evt.seatsTotal - currentTaken);
+            const fillPercent = Math.min(100, Math.round((currentTaken / evt.seatsTotal) * 100));
+
+            return `
+                <article class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 border-t-4 ${styles.borderTop} p-6 shadow-card hover:shadow-card-hover transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold border ${styles.badge}">
+                                <span class="w-1.5 h-1.5 rounded-full ${styles.dot}"></span>
+                                ${evt.category}
+                            </span>
+                            <span class="font-mono text-xs text-slate-500 dark:text-slate-400">
+                                ${seatsLeft} seats left
+                            </span>
+                        </div>
+
+                        <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white leading-snug mb-2">
+                            ${evt.title}
+                        </h3>
+
+                        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-5">
+                            ${evt.description}
+                        </p>
+                    </div>
+
+                    <div>
+                        <div class="space-y-2 text-xs text-slate-600 dark:text-slate-300 bg-slate-50 dark:bg-slate-800/60 p-3.5 rounded-xl border border-slate-100 dark:border-slate-800 mb-4">
+                            <div class="flex items-center gap-2">
+                                <i data-lucide="calendar" class="w-3.5 h-3.5 text-google-blue shrink-0"></i>
+                                <span class="font-medium">${evt.date}</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-google-red shrink-0"></i>
+                                <span class="truncate">${evt.venue}</span>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <div class="flex justify-between text-[11px] font-medium text-slate-500 dark:text-slate-400 mb-1.5">
+                                <span>Capacity</span>
+                                <span class="font-mono">${currentTaken}/${evt.seatsTotal}</span>
+                            </div>
+                            <div class="w-full h-1.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                                <div class="h-full ${styles.dot} rounded-full" style="width: ${fillPercent}%"></div>
+                            </div>
+                        </div>
+
+                        ${rsvpRecord ? `
+                            <button onclick="openRsvpModal('${evt.id}')" class="w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-display font-semibold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2">
+                                <i data-lucide="ticket" class="w-4 h-4"></i>
+                                <span>Pass Ready (${rsvpRecord.ticketCode})</span>
+                            </button>
+                        ` : `
+                            <button onclick="openEventRegistrationFlow('${evt.id}')" class="w-full py-2.5 px-4 rounded-xl bg-slate-900 dark:bg-google-blue hover:bg-google-blue dark:hover:bg-blue-600 text-white font-display font-semibold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2">
+                                <span>Register Now</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </button>
+                        `}
+                    </div>
+                </article>
+            `;
+        }
+
+        function renderEvents() {
+            const grid = document.getElementById('eventsGrid');
+            if (!grid) return;
+            grid.innerHTML = eventsData.map(evt => renderEventCardHtml(evt)).join('');
+            lucide.createIcons();
+        }
+
+        function handleEventDropdownChange(selectedValue) {
+            if (!selectedValue) return;
+            const dropdown = document.getElementById('eventPageSelect');
+            if (dropdown) dropdown.value = '';
+
+            if (selectedValue === 'MY_PASSES') {
+                openEventsPage('All', true, 'passes');
+                openStandaloneTabForEvents('All', true);
+            } else {
+                openEventsPage(selectedValue, true, 'browse');
+                openStandaloneTabForEvents(selectedValue, true);
+            }
+        }
+
+        function openEventRegistrationFlow(eventId) {
+            if (document.getElementById('eventsPortalPageView').classList.contains('hidden')) {
+                openEventsPage('All', true, 'browse');
+            }
+            openRsvpModal(eventId);
+        }
+
+        function openEventsPage(filterCategory = 'All', updateHash = true, initialTab = 'browse') {
+            activeEventPortalFilter = filterCategory || 'All';
+            document.getElementById('mainSiteView')?.classList.add('hidden');
+            document.getElementById('pastPeoplePageView')?.classList.add('hidden');
+            document.getElementById('eventsPortalPageView')?.classList.remove('hidden');
+
+            if (updateHash) {
+                history.replaceState(null, '', `#events-portal/${encodeURIComponent(activeEventPortalFilter)}`);
+            }
+
+            switchEventsPortalTab(initialTab);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            lucide.createIcons();
+        }
+
+        function closeEventsPage() {
+            document.getElementById('eventsPortalPageView')?.classList.add('hidden');
+            document.getElementById('mainSiteView')?.classList.remove('hidden');
+            history.replaceState(null, '', '#events');
+            renderEvents();
+            lucide.createIcons();
+        }
+
+        function switchEventsPortalTab(tab) {
+            const browseBtn = document.getElementById('tabBrowseEventsBtn');
+            const passesBtn = document.getElementById('tabMyPassesBtn');
+            const browseSec = document.getElementById('eventsPortalBrowseSection');
+            const passesSec = document.getElementById('eventsPortalPassesSection');
+
+            if (tab === 'passes') {
+                browseBtn.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-display font-semibold text-slate-600 dark:text-slate-300 transition-all';
+                passesBtn.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-display font-semibold bg-white dark:bg-slate-900 text-google-blue shadow-2xs transition-all flex items-center gap-1.5';
+                browseSec.classList.add('hidden');
+                passesSec.classList.remove('hidden');
+                renderMyRegisteredPasses();
+            } else {
+                browseBtn.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-display font-semibold bg-white dark:bg-slate-900 text-google-blue shadow-2xs transition-all';
+                passesBtn.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-display font-semibold text-slate-600 dark:text-slate-300 transition-all flex items-center gap-1.5';
+                passesSec.classList.add('hidden');
+                browseSec.classList.remove('hidden');
+                renderPortalEventFilters();
+                renderPortalEvents();
+            }
+            lucide.createIcons();
+        }
+
+        function renderPortalEventFilters() {
+            const categories = ['All', 'Workshop', 'Hackathon', 'Study Jam', 'Tech Talk'];
+            const container = document.getElementById('portalEventFilterContainer');
+            if (!container) return;
+            container.innerHTML = categories.map(cat => {
+                const isActive = activeEventPortalFilter === cat;
+                return `
+                    <button 
+                        onclick="setPortalEventFilter('${cat}')"
+                        class="px-4 py-2 rounded-xl text-xs sm:text-sm font-display font-semibold transition-all ${
+                            isActive 
+                            ? 'bg-google-blue text-white shadow-xs' 
+                            : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-google-blue/50'
+                        }"
+                    >
+                        ${cat}
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function setPortalEventFilter(cat) {
+            activeEventPortalFilter = cat;
+            renderPortalEventFilters();
+            renderPortalEvents();
+        }
+
+        function renderPortalEvents() {
+            const grid = document.getElementById('portalEventsGrid');
+            if (!grid) return;
+            const filtered = activeEventPortalFilter === 'All'
+                ? eventsData
+                : eventsData.filter(e => e.category === activeEventPortalFilter);
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full text-center py-12 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800">
+                        <p class="text-sm text-slate-500">No upcoming events in this category yet. Click "+ Create Event" above to publish one.</p>
+                    </div>
+                `;
+                return;
+            }
+            grid.innerHTML = filtered.map(evt => renderEventCardHtml(evt)).join('');
+            lucide.createIcons();
+        }
+
+        function renderMyRegisteredPasses() {
+            const grid = document.getElementById('myRegisteredPassesGrid');
+            if (!grid) return;
+
+            const entries = Object.entries(userRsvps).map(([evtId, pass]) => {
+                const evt = eventsData.find(e => e.id === evtId);
+                return evt ? { evt, pass } : null;
+            }).filter(Boolean);
+
+            if (entries.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full bg-white dark:bg-slate-900 rounded-2xl border border-dashed border-slate-300 dark:border-slate-800 p-10 text-center">
+                        <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-1">No Registered Passes Yet</h3>
+                        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mb-5">Register for any upcoming ADBU event to generate your QR Digital Pass.</p>
+                        <button onclick="switchEventsPortalTab('browse')" class="px-5 py-2.5 rounded-xl bg-google-blue text-white font-display font-semibold text-xs sm:text-sm">
+                            Browse Upcoming Events
+                        </button>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = entries.map(({ evt, pass }) => `
+                <div class="rounded-2xl border-2 border-dashed border-google-blue/40 bg-white dark:bg-slate-900 p-6 shadow-card flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3.5 mb-4">
+                            <span class="font-mono text-xs font-semibold uppercase tracking-wider text-google-green flex items-center gap-1.5">
+                                <span class="w-2 h-2 rounded-full bg-google-green"></span>
+                                Verified Digital Pass
+                            </span>
+                            <span class="font-mono text-xs font-bold px-2.5 py-0.5 rounded bg-slate-900 text-white dark:bg-white dark:text-slate-900">${pass.ticketCode}</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-1">${evt.title}</h3>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">${evt.date} • ${evt.venue}</p>
+
+                        <div class="flex items-start justify-between gap-3 bg-slate-50 dark:bg-slate-800/70 p-3.5 rounded-xl border border-slate-200/70 dark:border-slate-700 mb-4">
+                            <div class="space-y-1.5 text-xs">
+                                <div><span class="text-slate-400">Student:</span> <strong class="text-slate-800 dark:text-slate-100">${pass.name}</strong></div>
+                                <div><span class="text-slate-400">Roll / Dept:</span> <strong class="text-slate-800 dark:text-slate-100">${pass.rollNo} • ${pass.dept} (${pass.semester})</strong></div>
+                                <div><span class="text-slate-400">Contact:</span> <span class="text-slate-700 dark:text-slate-300">${pass.phone || pass.email}</span></div>
+                            </div>
+                            <div class="w-16 h-16 p-1 bg-white rounded-lg border border-slate-200 shrink-0">
+                                ${generateQrSvg(pass.ticketCode + pass.rollNo)}
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-2.5">
+                        <button onclick="downloadDigitalPass('${evt.id}')" class="flex-1 py-2.5 px-3 rounded-xl bg-google-blue hover:bg-blue-600 text-white text-xs font-display font-semibold flex items-center justify-center gap-1.5">
+                            <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                            <span>Download / Print</span>
+                        </button>
+                        <button onclick="openRsvpModal('${evt.id}')" class="py-2.5 px-3 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50">
+                            Inspect
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+            lucide.createIcons();
+        }
+
+        function openStandaloneTabForEvents(filterCategory = 'All', silentOnBlock = false) {
+            const filtered = filterCategory === 'All'
+                ? eventsData
+                : eventsData.filter(e => e.category === filterCategory);
+
+            const cardsHtml = filtered.map(evt => {
+                const reg = userRsvps[evt.id];
+                return `
+                    <div style="background:#fff;border:1px solid #e2e8f0;border-top:4px solid #4285F4;border-radius:16px;padding:22px;">
+                        <div style="font-size:11px;font-weight:700;color:#4285F4;text-transform:uppercase;margin-bottom:8px;">${evt.category}</div>
+                        <h3 style="margin:0 0 8px;font-size:18px;color:#0f172a;">${evt.title}</h3>
+                        <p style="font-size:13px;color:#475569;line-height:1.5;margin:0 0 14px;">${evt.description}</p>
+                        <div style="font-size:12px;color:#334155;margin-bottom:14px;"><strong>When:</strong> ${evt.date}<br/><strong>Where:</strong> ${evt.venue}</div>
+                        <div style="padding:10px;border-radius:10px;text-align:center;font-weight:600;font-size:12px;background:#eff6ff;color:#1d4ed8;">
+                            ${reg ? `Registered • Pass ID: ${reg.ticketCode}` : 'Complete Registration in Main Portal'}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            const standaloneHtml = `<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Events Portal — GDG On Campus • ADBU</title></head>
+<body style="margin:0;font-family:Inter,Arial,sans-serif;background:#f8fafc;color:#0f172a;">
+    <div style="height:4px;background:linear-gradient(90deg,#4285F4 0% 25%,#EA4335 25% 50%,#FBBC04 50% 75%,#34A853 75% 100%);"></div>
+    <main style="max-width:1040px;margin:0 auto;padding:40px 24px;">
+        <h1 style="margin:0 0 8px;font-size:28px;">Upcoming Events (${filterCategory}) — GDG On Campus • Assam Don Bosco University</h1>
+        <p style="margin:0 0 28px;color:#64748b;">Azara Campus, Guwahati</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;">${cardsHtml}</div>
+    </main>
+</body></html>`;
+
+            try {
+                const blob = new Blob([standaloneHtml], { type: 'text/html' });
+                const win = window.open(URL.createObjectURL(blob), '_blank');
+                if (!win && !silentOnBlock) showToast('Opened Events Portal in-app.', 'info');
+            } catch (err) {}
+        }
+
+        function openRsvpModal(eventId) {
+            const evt = eventsData.find(e => e.id === eventId);
+            if (!evt) return;
+            activeRsvpEventId = eventId;
+
+            const existingPass = userRsvps[eventId];
+            const modal = document.getElementById('rsvpModal');
+            const form = document.getElementById('rsvpForm');
+            const passView = document.getElementById('digitalPassView');
+
+            if (existingPass) {
+                document.getElementById('rsvpModalTitle').textContent = 'Your Verified ADBU Digital Pass';
+                form.classList.add('hidden');
+                passView.classList.remove('hidden');
+
+                document.getElementById('passTicketCode').textContent = existingPass.ticketCode;
+                document.getElementById('passEventTitle').textContent = evt.title;
+                document.getElementById('passEventDetails').textContent = `${evt.date} • ${evt.venue}`;
+                document.getElementById('passAttendeeName').textContent = existingPass.name;
+                document.getElementById('passAttendeeRoll').textContent = `${existingPass.rollNo} • ${existingPass.dept} (${existingPass.semester})`;
+                document.getElementById('passAttendeeTrack').textContent = existingPass.phone || existingPass.email;
+                document.getElementById('passQrContainer').innerHTML = generateQrSvg(existingPass.ticketCode + existingPass.rollNo);
+            } else {
+                document.getElementById('rsvpModalTitle').textContent = 'ADBU Student Event Registration';
+                form.classList.remove('hidden');
+                passView.classList.add('hidden');
+
+                document.getElementById('rsvpEventCategory').textContent = evt.category;
+                document.getElementById('rsvpEventName').textContent = evt.title;
+                document.getElementById('rsvpEventMeta').textContent = `${evt.date} • ${evt.venue}`;
+            }
+
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+            lucide.createIcons();
+        }
+
+        function closeRsvpModal() {
+            document.getElementById('rsvpModal').classList.add('hidden');
+            document.body.style.overflow = '';
+            activeRsvpEventId = null;
+        }
+
+        function submitRsvp(e) {
+            e.preventDefault();
+            if (!activeRsvpEventId) return;
+
+            const name = document.getElementById('rsvpStudentName').value.trim();
+            const rollNo = document.getElementById('rsvpRollNo').value.trim().toUpperCase();
+            const dept = document.getElementById('rsvpDept').value;
+            const semester = document.getElementById('rsvpSemester').value;
+            const email = document.getElementById('rsvpEmail').value.trim();
+            const phone = document.getElementById('rsvpPhone').value.trim();
+            const ticketCode = `#ADBU-${Math.floor(1000 + Math.random() * 9000)}`;
+
+            userRsvps[activeRsvpEventId] = { name, rollNo, dept, semester, email, phone, ticketCode };
+            localStorage.setItem('gdg_adbu_rsvps', JSON.stringify(userRsvps));
+
+            updateRegisteredPassesBadge();
+            renderEvents();
+            renderPortalEvents();
+            renderMyRegisteredPasses();
+            openRsvpModal(activeRsvpEventId);
+            showToast('Registration confirmed! QR Digital Pass generated.', 'success');
+        }
+
+        function downloadDigitalPass(eventId) {
+            const evt = eventsData.find(e => e.id === eventId);
+            const pass = userRsvps[eventId];
+            if (!evt || !pass) return;
+
+            const qrSvg = generateQrSvg(pass.ticketCode + pass.rollNo);
+            const passHtml = `<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>GDG ADBU Pass — ${pass.ticketCode}</title>
+<style>
+    body { font-family: Arial, sans-serif; background: #f8fafc; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; padding: 20px; }
+    .pass { background: #fff; border: 2px dashed #4285F4; border-radius: 20px; max-width: 460px; width: 100%; padding: 28px; }
+    .stripe { height: 5px; border-radius: 4px; background: linear-gradient(90deg,#4285F4 0% 25%,#EA4335 25% 50%,#FBBC04 50% 75%,#34A853 75% 100%); margin-bottom: 18px; }
+    .grid { display: flex; justify-content: space-between; gap: 16px; background: #f8fafc; padding: 14px; border-radius: 12px; border: 1px solid #e2e8f0; margin-top: 16px; }
+    .qr { width: 84px; height: 84px; background: #fff; padding: 4px; border: 1px solid #cbd5e1; border-radius: 8px; }
+    .btn { margin-top: 18px; width: 100%; padding: 11px; background: #4285F4; color: #fff; border: none; border-radius: 10px; font-weight: bold; cursor: pointer; }
+    @media print { .btn { display: none; } body { background: #fff; } }
+</style></head>
+<body>
+    <div class="pass">
+        <div class="stripe"></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+            <strong style="color:#4285F4;font-size:12px;">GDG ON CAMPUS • ASSAM DON BOSCO UNIVERSITY</strong>
+            <span style="background:#0f172a;color:#fff;padding:4px 10px;border-radius:6px;font-family:monospace;font-weight:bold;">${pass.ticketCode}</span>
+        </div>
+        <h2 style="margin:0 0 6px;font-size:19px;color:#0f172a;">${evt.title}</h2>
+        <div style="font-size:13px;color:#475569;">${evt.date} • ${evt.venue}</div>
+        <div class="grid">
+            <div style="font-size:13px;line-height:1.6;color:#1e293b;">
+                <div><strong>Student:</strong> ${pass.name}</div>
+                <div><strong>Roll ID:</strong> ${pass.rollNo}</div>
+                <div><strong>Dept &amp; Sem:</strong> ${pass.dept} (${pass.semester})</div>
+                <div><strong>Contact:</strong> ${pass.phone || pass.email}</div>
+            </div>
+            <div class="qr">${qrSvg}</div>
+        </div>
+        <button class="btn" onclick="window.print()">Print / Save Pass as PDF</button>
+    </div>
+</body></html>`;
+
+            const blob = new Blob([passHtml], { type: 'text/html' });
+            window.open(URL.createObjectURL(blob), '_blank');
+        }
+
+        function cancelRsvp() {
+            if (!activeRsvpEventId) return;
+            delete userRsvps[activeRsvpEventId];
+            localStorage.setItem('gdg_adbu_rsvps', JSON.stringify(userRsvps));
+            updateRegisteredPassesBadge();
+            renderEvents();
+            renderPortalEvents();
+            renderMyRegisteredPasses();
+            closeRsvpModal();
+            showToast('Registration cancelled.', 'info');
+        }
+
+        // =====================================================================
+        // ACHIEVEMENTS & MILESTONES
+        // =====================================================================
+        function renderAchievements() {
+            const grid = document.getElementById('achievementsGrid');
+            if (!grid) return;
+
+            grid.innerHTML = achievementsData.map(ach => {
+                const styles = getAccentClasses(ach.accent);
+                return `
+                    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 border-l-4 ${styles.borderLeft} p-6 shadow-card hover:shadow-card-hover transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3.5">
+                                <span class="px-2.5 py-1 rounded-lg text-[11px] font-semibold border ${styles.badge}">
+                                    ${ach.category}
+                                </span>
+                                <span class="font-mono text-xs font-semibold text-slate-400">${ach.year}</span>
+                            </div>
+
+                            <h3 class="font-display font-bold text-base sm:text-lg text-slate-900 dark:text-white leading-snug mb-2">
+                                ${ach.title}
+                            </h3>
+
+                            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-5">
+                                ${ach.description}
+                            </p>
+                        </div>
+
+                        <div class="pt-3.5 border-t border-slate-100 dark:border-slate-800 flex items-center gap-2 text-xs font-semibold text-slate-800 dark:text-slate-200">
+                            <i data-lucide="trophy" class="w-4 h-4 text-google-yellow shrink-0"></i>
+                            <span>${ach.metric}</span>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            lucide.createIcons();
+        }
+
+        // =====================================================================
+        // PAST PEOPLE & ALUMNI HALL OF FAME (EMPTY BY DEFAULT + NEW WEBPAGE)
+        // =====================================================================
+        function getInitials(name) {
+            return name
+                .split(' ')
+                .filter(Boolean)
+                .map(part => part[0])
+                .join('')
+                .toUpperCase()
+                .slice(0, 2);
+        }
+
+        function renderEmptyPastPeopleCard(cohortLabel = null) {
+            const targetCohort = cohortLabel && cohortLabel !== 'All Past Cohorts' ? cohortLabel : '2025–26 Cohort';
+            const title = cohortLabel
+                ? `No Past Members Added for ${cohortLabel} Yet`
+                : 'Past People Directory Is Currently Empty';
+            const desc = cohortLabel
+                ? `There are currently 0 members recorded in ${cohortLabel}. Add past ADBU organizers or alumni to build this cohort's archive.`
+                : 'Select any cohort year from the dropdown above to open its dedicated directory webpage, or add a past member to get started.';
+
+            return `
+                <div class="bg-white dark:bg-slate-900 rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-10 sm:p-14 text-center">
+                    <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-slate-800 text-google-blue flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="users" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-1.5">
+                        ${title}
+                    </h3>
+                    <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 max-w-md mx-auto leading-relaxed mb-6">
+                        ${desc}
+                    </p>
+                    <button onclick="openAdminModal('alumni', '${targetCohort}')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-google-blue hover:bg-blue-600 text-white font-display font-semibold text-xs sm:text-sm shadow-xs transition-colors">
+                        <i data-lucide="user-plus" class="w-4 h-4"></i>
+                        <span>+ Add Past Member</span>
+                    </button>
+                </div>
+            `;
+        }
+
+        function renderAlumniCard(person, showCohortBadge = true) {
+            const styles = getAccentClasses(person.accent);
+            const initials = getInitials(person.name);
+
+            return `
+                <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-card hover:shadow-card-hover transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-start justify-between gap-3 mb-4">
+                            <div class="flex items-center gap-3.5">
+                                <div class="w-11 h-11 rounded-xl bg-gradient-to-br ${styles.avatar} text-white font-display font-bold text-sm flex items-center justify-center shrink-0">
+                                    ${initials}
+                                </div>
+                                <div>
+                                    <h3 class="font-display font-bold text-base text-slate-900 dark:text-white leading-tight">
+                                        ${person.name}
+                                    </h3>
+                                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${person.batch}</p>
+                                </div>
+                            </div>
+                            <button onclick="removeAlumniEntry('${person.id}')" title="Remove member" class="p-1.5 rounded-lg text-slate-400 hover:text-rose-500 transition-colors">
+                                <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                            </button>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-1.5 mb-3">
+                            <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold border ${styles.badge}">
+                                ${person.role}
+                            </span>
+                            ${showCohortBadge ? `<span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${person.cohort}</span>` : ''}
+                        </div>
+
+                        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+                            ${person.bio}
+                        </p>
+                    </div>
+
+                    <div class="pt-3.5 border-t border-slate-100 dark:border-slate-800 flex items-center gap-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300">
+                        <i data-lucide="briefcase" class="w-3.5 h-3.5 text-google-blue shrink-0"></i>
+                        <span class="truncate">${person.currentStatus}</span>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderAlumniMainSection() {
+            const container = document.getElementById('alumniMainContainer');
+            if (!container) return;
+
+            if (alumniData.length === 0) {
+                container.innerHTML = renderEmptyPastPeopleCard(null);
+            } else {
+                container.innerHTML = `
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        ${alumniData.map(person => renderAlumniCard(person, true)).join('')}
+                    </div>
+                `;
+            }
+            lucide.createIcons();
+        }
+
+        function removeAlumniEntry(id) {
+            alumniData = alumniData.filter(item => item.id !== id);
+            localStorage.setItem('gdg_adbu_alumni', JSON.stringify(alumniData));
+            renderAlumniMainSection();
+            renderDedicatedPageContent();
+            showToast('Past member removed.', 'info');
+        }
+
+        function handleCohortDropdownChange(selectedCohort) {
+            if (!selectedCohort) return;
+            const mainDropdown = document.getElementById('cohortPageSelect');
+            if (mainDropdown) mainDropdown.value = '';
+
+            openPastPeoplePage(selectedCohort, true);
+            openStandaloneTabForCohort(selectedCohort, true);
+        }
+
+        function openPastPeoplePage(cohort, updateHash = true) {
+            activePageCohort = cohort;
+            document.getElementById('mainSiteView')?.classList.add('hidden');
+            document.getElementById('eventsPortalPageView')?.classList.add('hidden');
+            document.getElementById('pastPeoplePageView')?.classList.remove('hidden');
+
+            const pageDropdown = document.getElementById('dedicatedPageCohortSelect');
+            if (pageDropdown) pageDropdown.value = cohort;
+
+            document.getElementById('dedicatedPageTitle').textContent = `${cohort} — Past People Directory`;
+            document.getElementById('dedicatedPageSubtitle').textContent = cohort === 'All Past Cohorts'
+                ? 'Complete archive of all added past student organizers, technical leads, and alumni across cohorts at Assam Don Bosco University.'
+                : `Official archive of past student organizers, technical leads, and alumni contributors from the ${cohort} at ADBU Azara Campus.`;
+
+            if (updateHash) {
+                history.replaceState(null, '', `#past-people/${encodeURIComponent(cohort)}`);
+            }
+
+            renderDedicatedPageContent();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            lucide.createIcons();
+        }
+
+        function switchDedicatedCohort(cohort) {
+            openPastPeoplePage(cohort, true);
+        }
+
+        function closePastPeoplePage() {
+            document.getElementById('pastPeoplePageView')?.classList.add('hidden');
+            document.getElementById('mainSiteView')?.classList.remove('hidden');
+            history.replaceState(null, '', '#alumni');
+            renderAlumniMainSection();
+            lucide.createIcons();
+        }
+
+        function renderDedicatedPageContent() {
+            const container = document.getElementById('dedicatedPageMembersContainer');
+            if (!container) return;
+
+            const query = (document.getElementById('dedicatedAlumniSearch')?.value || '').trim().toLowerCase();
+
+            const filtered = alumniData.filter(person => {
+                const matchesCohort = activePageCohort === 'All Past Cohorts' || person.cohort === activePageCohort;
+                if (!matchesCohort) return false;
+                if (!query) return true;
+                return (
+                    person.name.toLowerCase().includes(query) ||
+                    person.role.toLowerCase().includes(query) ||
+                    person.currentStatus.toLowerCase().includes(query) ||
+                    person.batch.toLowerCase().includes(query)
+                );
+            });
+
+            if (filtered.length === 0) {
+                container.innerHTML = renderEmptyPastPeopleCard(activePageCohort);
+            } else {
+                container.innerHTML = `
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        ${filtered.map(person => renderAlumniCard(person, activePageCohort === 'All Past Cohorts')).join('')}
+                    </div>
+                `;
+            }
+            lucide.createIcons();
+        }
+
+        function openStandaloneTabForCohort(cohort, silentOnBlock = false) {
+            const matchingMembers = alumniData.filter(p => cohort === 'All Past Cohorts' || p.cohort === cohort);
+            const cardsHtml = matchingMembers.length === 0
+                ? `<div style="background:#fff;border:1px dashed #cbd5e1;border-radius:16px;padding:48px 24px;text-align:center;">
+                        <h3 style="margin:0 0 8px;font-size:18px;color:#0f172a;">No Past Members Added for ${cohort} Yet</h3>
+                        <p style="margin:0;color:#64748b;font-size:14px;">Return to the main GDG On Campus • Assam Don Bosco University portal to add past members.</p>
+                   </div>`
+                : `<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;">
+                        ${matchingMembers.map(m => `
+                            <div style="background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:22px;">
+                                <div style="font-size:11px;font-weight:700;color:#4285F4;text-transform:uppercase;margin-bottom:6px;">${m.role} • ${m.cohort}</div>
+                                <h3 style="margin:0 0 4px;font-size:18px;color:#0f172a;">${m.name}</h3>
+                                <div style="font-size:12px;color:#64748b;margin-bottom:12px;">${m.batch}</div>
+                                <p style="font-size:13px;color:#334155;line-height:1.5;margin:0 0 14px;">${m.bio}</p>
+                                <div style="padding-top:12px;border-top:1px solid #f1f5f9;font-size:12px;font-weight:600;color:#1e293b;">${m.currentStatus}</div>
+                            </div>
+                        `).join('')}
+                   </div>`;
+
+            const standaloneHtml = `<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>${cohort} — GDG On Campus • ADBU</title></head>
+<body style="margin:0;font-family:Inter,Arial,sans-serif;background:#f8fafc;color:#0f172a;">
+    <div style="height:4px;background:linear-gradient(90deg,#4285F4 0% 25%,#EA4335 25% 50%,#FBBC04 50% 75%,#34A853 75% 100%);"></div>
+    <main style="max-width:1040px;margin:0 auto;padding:40px 24px;">
+        <h1 style="margin:0 0 8px;font-size:28px;">${cohort} — Past People Directory</h1>
+        <p style="margin:0 0 28px;color:#64748b;">GDG On Campus • Assam Don Bosco University</p>
+        ${cardsHtml}
+    </main>
+</body></html>`;
+
+            try {
+                const blob = new Blob([standaloneHtml], { type: 'text/html' });
+                const win = window.open(URL.createObjectURL(blob), '_blank');
+                if (!win && !silentOnBlock) showToast('Opened cohort directory in-app.', 'info');
+            } catch (err) {}
+        }
+
+        // =====================================================================
+        // ADMIN MODAL (ADD EVENT, ACHIEVEMENT, OR ALUMNI)
+        // =====================================================================
+        function openAdminModal(type, preselectedCohort = '2025–26 Cohort') {
+            currentAdminType = type;
+            const modal = document.getElementById('adminModal');
+            const titleEl = document.getElementById('adminModalTitle');
+            const fieldsEl = document.getElementById('adminFormFields');
+
+            if (type === 'event') {
+                titleEl.textContent = 'Create New Campus Event';
+                fieldsEl.innerHTML = `
+                    <div>
+                        <label class="block text-xs font-semibold mb-1">Event Title *</label>
+                        <input type="text" name="title" required placeholder="e.g., Flutter Forward Extended ADBU" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none focus:border-google-blue" />
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold mb-1">Category *</label>
+                            <select name="category" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none">
+                                <option>Workshop</option>
+                                <option>Hackathon</option>
+                                <option>Study Jam</option>
+                                <option>Tech Talk</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold mb-1">Total Seats *</label>
+                            <input type="number" name="seatsTotal" required value="100" min="10" max="1000" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none" />
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold mb-1">Date &amp; Time *</label>
+                        <input type="text" name="date" required placeholder="e.g., April 10, 2027 • 2:00 PM IST" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none" />
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold mb-1">Campus Venue *</label>
+                        <input type="text" name="venue" required placeholder="e.g., School of Technology Auditorium, Azara" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none" />
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold mb-1">Event Summary *</label>
+                        <textarea name="description" rows="2" required placeholder="Brief description of what students will build or learn..." class="w-full px-3.5 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none"></textarea>
+                    </div>
+                `;
+            } else if (type === 'achievement') {
+                titleEl.textContent = 'Add Chapter Milestone';
+                fieldsEl.innerHTML = `
+                    <div>
+                        <label class="block text-xs font-semibold mb-1">Milestone / Award Title *</label>
+                        <input type="text" name="title" required placeholder="e.g., Google Cloud Study Jam Tier-1 Campus" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none" />
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold mb-1">Category *</label>
+                            <select name="category" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none">
+                                <option>Global Recognition</option>
+                                <option>Hackathon</option>
+                                <option>Open Source</option>
+                                <option>Community Milestone</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold mb-1">Year *</label>
+                            <input type="text" name="year" required value="2026" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none" />
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold mb-1">Key Highlight Metric *</label>
+                        <input type="text" name="metric" required placeholder="e.g., 250+ Developers Certified" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none" />
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold mb-1">Details *</label>
+                        <textarea name="description" rows="2" required placeholder="Describe the team or chapter achievement..." class="w-full px-3.5 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none"></textarea>
+                    </div>
+                `;
+            } else if (type === 'alumni') {
+                titleEl.textContent = 'Add Past Member / Alumni';
+                fieldsEl.innerHTML = `
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold mb-1">Full Name *</label>
+                            <input type="text" name="name" required placeholder="Enter full name" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none" />
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold mb-1">Cohort *</label>
+                            <select name="cohort" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none">
+                                <option value="2025–26 Cohort" ${preselectedCohort === '2025–26 Cohort' ? 'selected' : ''}>2025–26 Cohort</option>
+                                <option value="2024–25 Cohort" ${preselectedCohort === '2024–25 Cohort' ? 'selected' : ''}>2024–25 Cohort</option>
+                                <option value="2023–24 Founding Cohort" ${preselectedCohort === '2023–24 Founding Cohort' ? 'selected' : ''}>2023–24 Founding Cohort</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold mb-1">Chapter Role *</label>
+                            <input type="text" name="role" required placeholder="e.g., GDG Campus Lead / Tech Lead" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none" />
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold mb-1">ADBU Graduation Batch *</label>
+                            <input type="text" name="batch" required placeholder="e.g., B.Tech CSE • Class of 2026" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none" />
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold mb-1">Current Role / Company *</label>
+                        <input type="text" name="currentStatus" required placeholder="e.g., Software Engineer" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none" />
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold mb-1">Short Contribution Bio *</label>
+                        <textarea name="bio" rows="2" required placeholder="Highlight their impact at GDG On Campus ADBU..." class="w-full px-3.5 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm outline-none"></textarea>
+                    </div>
+                `;
+            }
+
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeAdminModal() {
+            document.getElementById('adminModal').classList.add('hidden');
+            document.body.style.overflow = '';
+            currentAdminType = null;
+        }
+
+        function handleAdminSubmit(e) {
+            e.preventDefault();
+            const formData = new FormData(e.target);
+            const colors = ['blue', 'red', 'yellow', 'green'];
+            const randomAccent = colors[Math.floor(Math.random() * colors.length)];
+
+            if (currentAdminType === 'event') {
+                eventsData.unshift({
+                    id: 'evt-' + Date.now(),
+                    title: formData.get('title'),
+                    category: formData.get('category'),
+                    date: formData.get('date'),
+                    venue: formData.get('venue'),
+                    description: formData.get('description'),
+                    seatsTotal: parseInt(formData.get('seatsTotal'), 10) || 100,
+                    seatsTaken: 1,
+                    accent: randomAccent
+                });
+                localStorage.setItem('gdg_adbu_events', JSON.stringify(eventsData));
+                renderEvents();
+                renderPortalEvents();
+                showToast('New campus event published!', 'success');
+            } else if (currentAdminType === 'achievement') {
+                achievementsData.unshift({
+                    id: 'ach-' + Date.now(),
+                    title: formData.get('title'),
+                    category: formData.get('category'),
+                    year: formData.get('year'),
+                    metric: formData.get('metric'),
+                    description: formData.get('description'),
+                    accent: randomAccent
+                });
+                localStorage.setItem('gdg_adbu_achievements', JSON.stringify(achievementsData));
+                renderAchievements();
+                showToast('Chapter milestone added!', 'success');
+            } else if (currentAdminType === 'alumni') {
+                alumniData.unshift({
+                    id: 'alm-' + Date.now(),
+                    name: formData.get('name'),
+                    cohort: formData.get('cohort'),
+                    role: formData.get('role'),
+                    batch: formData.get('batch'),
+                    currentStatus: formData.get('currentStatus'),
+                    bio: formData.get('bio'),
+                    accent: randomAccent
+                });
+                localStorage.setItem('gdg_adbu_alumni', JSON.stringify(alumniData));
+                renderAlumniMainSection();
+                renderDedicatedPageContent();
+                showToast('Past member added to directory!', 'success');
+            }
+
+            closeAdminModal();
+        }
+
+        // =====================================================================
+        // TOAST HELPER
+        // =====================================================================
+        function showToast(message, type = 'info') {
+            const container = document.getElementById('toastContainer');
+            const toast = document.createElement('div');
+            const styles = {
+                success: 'bg-emerald-950/95 border-emerald-500/40 text-emerald-100',
+                info: 'bg-slate-900/95 border-slate-700 text-slate-100'
+            };
+            toast.className = `pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-xl border shadow-xl backdrop-blur-md text-xs sm:text-sm font-medium transition-all duration-300 translate-y-2 opacity-0 ${styles[type] || styles.info}`;
+            toast.innerHTML = `
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-google-green shrink-0"></i>
+                <span>${message}</span>
+            `;
+            container.appendChild(toast);
+            lucide.createIcons();
+
+            requestAnimationFrame(() => toast.classList.remove('translate-y-2', 'opacity-0'));
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-2');
+                setTimeout(() => toast.remove(), 300);
+            }, 3200);
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeRsvpModal();
+                closeAdminModal();
+            }
+        });
+    </script>
+</body>
+</html>
